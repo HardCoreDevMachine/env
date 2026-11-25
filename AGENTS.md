@@ -61,9 +61,11 @@ bd close <id>         # Complete work
 
 ### Rules
 
-- Use `bd` for ALL task tracking — do NOT use TodoWrite, TaskCreate, or markdown TODO lists
-- Run `bd prime` for detailed command reference and session close protocol
-- Use `bd remember` for persistent knowledge — do NOT use MEMORY.md files
+- Use `bd --sandbox` for persistent issue tracking. Create, claim, update, and close Beads issues; OMP todos never replace Beads.
+- Use OMP `todo` only as a session-local execution plan for a user task with three or more steps or an explicit task list. Keep it current as work progresses; do not use it for cross-session tracking.
+- Keep OMP `context_notes` current after a material decision, changed-file milestone, verification result, or discovered blocker, and before a context rollover. Record only compact task state, evidence, risks, and exact next steps; never secrets or copied file bodies.
+- Run `bd --sandbox prime` for detailed command reference and session close protocol.
+- Use `bd remember` for persistent knowledge — do NOT use MEMORY.md files.
 
 ## Завершение сессии
 
